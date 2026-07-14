@@ -1,4 +1,4 @@
-<h4 data-importer="text" align="center">Dotcandoit : Security Researcher | Full-Stack & Web3 Engineering Background</h4>
+<h3 data-importer="text" align="center">Dotcandoit : Security Researcher | Full-Stack & Web3 Engineering Background</h3>
 
 ###
 
@@ -6,10 +6,6 @@
   <img src="https://streak-stats.demolab.com?user=Daniudog&locale=en&mode=daily&theme=merko&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
   <img src="https://raw.githubusercontent.com/Daniudog/Daniudog/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=merko&hide_border=true" height="150" alt="languages graph"  />
 </div>
-
-###
-
-<img data-importer="image" align="right" height="150" src="https://i.pinimg.com/736x/45/89/ec/4589ecc401d3c35a565656fd9cf000cf.jpg"  />
 
 ###
 
@@ -49,11 +45,5 @@
 <br clear="both">
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/Daniudog/Daniudog/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
-<div data-importer="image" align="center">
-  <img data-importer="image" height="400" src="https://i.pinimg.com/736x/77/4d/dd/774ddd973e8fe5429c2f7c44b0dc62d9.jpg"  />
-</div>
 
 ###
